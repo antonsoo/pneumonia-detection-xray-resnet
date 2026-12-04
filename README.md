@@ -161,7 +161,7 @@ Please use the Notebook located in the `notebook` directory, or use the followin
 
 ## Author
 
-Anton Soloviev - https://www.upwork.com/freelancers/~01b9d171164a005062
+Anthony Mercer - https://www.upwork.com/freelancers/~01b9d171164a005062
 
 -------
 
