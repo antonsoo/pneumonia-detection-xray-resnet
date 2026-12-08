@@ -95,7 +95,7 @@ The model achieved the following performance on the test set:
 1. Clone this repository:
 
     ```bash
-    git clone https://github.com/antonsoo/pneumonia-detection-xray-resnet
+    git clone https://github.com/anthonymerx/pneumonia-detection-xray-resnet
     ```
 
 2. Navigate to the project directory:
